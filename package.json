@@ -1,0 +1,19 @@
+{
+  "name": "high-workload-nodejs",
+  "version": "1.0.0",
+  "description": "High workload application using vanilla Node.js - no frameworks",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:multicore": "node server-multicore.js",
+    "burn": "node cpu-burner.js",
+    "test": "node test-client.js",
+    "k6": "k6 run k6-test.js",
+    "k6:quick": "k6 run k6-quick.js",
+    "k6:90": "k6 run k6-90percent.js",
+    "k6:max": "k6 run --vus 50 --duration 2m k6-90percent.js"
+  },
+  "keywords": ["nodejs", "workload", "stress-test", "vanilla", "k6"],
+  "author": "",
+  "license": "MIT"
+}
